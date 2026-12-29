@@ -1,6 +1,5 @@
 
-<img width="1200" height="331" alt="BD6DDE17-71ED-4560-9659-E3F872FDA979" src="https://github.com/user-attachments/assets/af3968a8-7cce-415f-9fd6-269113fa9fae" />
-
+<img width="960" height="707" alt="IMG_1452" src="https://github.com/user-attachments/assets/4330b7e6-9dc6-48ea-a5a7-cb9c8dc66223" />
 
 𓏴𓏴 ͜͝𓈒  sp 9w8🐾 ⋮𓈒✚ i love my friends 💖 /p
 
