@@ -7,8 +7,6 @@
 
 ##### https://joycebyers.atabook.org/
 
-##### https://colormytree.me/2026/01KCDCZ5ZWWTSMDY548W1JMBH3
-
 -
 
  :D [pt-hall-of-media](https://github.com/pt-hall-of-media)
